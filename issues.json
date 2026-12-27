@@ -1,3 +1,17 @@
 [
-{"id":"2026-12-26","date":"2026-12-26","date_label":"Saturday, Dec 26, 2026","title":"The chip race, from Beijing to Bengaluru","minutes":7,"dek":"China's chip gap and Washington's next move, India's push beyond fabs, and how to brief an executive in thirty seconds.","themes":["Chips","India","Career"]}
+ {
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "date_label": "Saturday, Dec 26, 2026",
+  "title": "The chip race, from Beijing to Bengaluru",
+  "minutes": 7,
+  "dek": "China's chip gap and Washington's next move, India's push beyond fabs, and how to brief an executive in thirty seconds.",
+  "themes": [
+   "Chips",
+   "India",
+   "Career"
+  ],
+  "guid": "nightly-read-2026-12-26-r2",
+  "page": "2026-12-26-nightly-read"
+ }
 ]

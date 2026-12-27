@@ -5,14 +5,15 @@
 <link>https://vigneshsridh.github.io/bedtime-digest/</link>
 <description>One five to ten minute read a night on tech, AI, chips, India and career craft.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 06:59:15 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 07:02:45 +0000</lastBuildDate>
 <item>
-<title>The chip race, from Beijing to Bengaluru</title>
-<link>https://vigneshsridh.github.io/bedtime-digest/posts/2026-12-26.html</link>
-<guid isPermaLink="false">nightly-read-2026-12-26</guid>
+<title>Nightly read · Saturday, Dec 26</title>
+<link>https://vigneshsridh.github.io/bedtime-digest/posts/2026-12-26-nightly-read.html</link>
+<guid isPermaLink="false">nightly-read-2026-12-26-r2</guid>
 <pubDate>Sat, 26 Dec 2026 22:00:00 -0800</pubDate>
-<description>China&#x27;s chip gap and Washington&#x27;s next move, India&#x27;s push beyond fabs, and how to brief an executive in thirty seconds.</description>
-<content:encoded><![CDATA[<p><em>Saturday, Dec 26, 2026 · about 7 minutes</em></p>
+<description>The chip race, from Beijing to Bengaluru. China&#x27;s chip gap and Washington&#x27;s next move, India&#x27;s push beyond fabs, and how to brief an executive in thirty seconds.</description>
+<content:encoded><![CDATA[<p><strong>The chip race, from Beijing to Bengaluru</strong></p>
+<p><em>About 7 minutes</em></p>
 <p>Tonight's read follows one thread through three places. Washington is tightening the screws on China's access to chips, India is quietly building the parts of the chip industry that sit around the fab, and both stories end in a room where someone has to brief an executive in thirty seconds.</p>
 
 <h2>1. China's chip gap is real, and Washington wants it wider</h2>
@@ -27,7 +28,7 @@
 <li><strong>Revenue:</strong> In a passage Sharp quotes from investor Bob Chen, Epoch AI estimates that the combined annualized revenue of China's six leading AI companies is only a tenth of OpenAI and Anthropic's combined total.</li>
 </ul>
 
-<p><img src="https://vigneshsridh.github.io/bedtime-digest/img/2026-12-26-wafers.png" alt="Bar chart: China, mostly via SMIC, 20,000 wafers per month in Feb 2026; China's target 100,000 in 1 to 2 years; TSMC around 600,000 advanced-node wafers per month"></p>
+<p><img src="https://vigneshsridh.github.io/bedtime-digest/img/2026-12-26-wafers-chart.jpg" width="1200" height="540" alt="Bar chart: China, mostly via SMIC, 20,000 wafers per month in Feb 2026; China's target 100,000 in 1 to 2 years; TSMC around 600,000 advanced-node wafers per month"></p>
 <p><em>Chart by Claude from figures in Sharp Text (Dec 11, 2026). The SMIC figures are Nikkei's, February 2026.</em></p>
 
 <table>
