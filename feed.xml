@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel>
+<title>Nightly read</title>
+<link>https://vigneshsridh.github.io/bedtime-digest/</link>
+<description>One five to ten minute read a night on tech, AI, chips, India and career craft.</description>
+<language>en</language>
+<lastBuildDate>Sun, 27 Dec 2026 05:44:24 +0000</lastBuildDate>
+<item>
+<title>The chip race, from Beijing to Bengaluru</title>
+<link>https://vigneshsridh.github.io/bedtime-digest/posts/2026-12-26.html</link>
+<guid isPermaLink="false">nightly-read-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 22:00:00 -0800</pubDate>
+<description>China&#x27;s chip gap and Washington&#x27;s next move, India&#x27;s push beyond fabs, and how to brief an executive in thirty seconds.</description>
+<content:encoded><![CDATA[<p><em>Saturday, Dec 26, 2026 · about 7 minutes</em></p>
+<p>Tonight's read follows one thread through three places. Washington is tightening the screws on China's access to chips, India is quietly building the parts of the chip industry that sit around the fab, and both stories end in a room where someone has to brief an executive in thirty seconds.</p>
+
+<h2>1. China's chip gap is real, and Washington wants it wider</h2>
+
+<p>Andrew Sharp's December 11 essay on Sharp Text starts from an uncomfortable position for a policy writer: he thinks the export controls of the last four years mostly worked. In his words, the chip policies "full of leaks and loopholes, were actually pretty effective." Now Congress is working on laws of its own to cut Chinese access to U.S.-based AI computing and to high-end chipmaking equipment, a few weeks after the Commerce Department announced a rule cracking down on remote access to advanced computing.</p>
+
+<p>Sharp's case that China is still far behind rests on a handful of numbers, each from someone else's reporting:</p>
+<ul>
+<li><strong>Output:</strong> Nikkei, citing two sources in February 2026, reported that China, largely through SMIC, was producing only 20,000 wafers per month and aiming for 100,000 in one to two years. By comparison, Sharp writes, TSMC produces around 600,000 advanced-node wafers per month.</li>
+<li><strong>Yields:</strong> The Financial Times reported that the SMIC-made Huawei Ascend improved from yields of about 20 percent to nearly 40 percent by February 2025. Nvidia's Blackwell chips are estimated at 60 to 80 percent.</li>
+<li><strong>Reach:</strong> A November 18 report to Congress cited a source who estimated that Chinese-made chips amount to only 2–3 percent of production outside the country.</li>
+<li><strong>Revenue:</strong> In a passage Sharp quotes from investor Bob Chen, Epoch AI estimates that the combined annualized revenue of China's six leading AI companies is only a tenth of OpenAI and Anthropic's combined total.</li>
+</ul>
+
+<p><img src="https://vigneshsridh.github.io/bedtime-digest/img/2026-12-26-wafers.png" alt="Bar chart: China, mostly via SMIC, 20,000 wafers per month in Feb 2026; China's target 100,000 in 1 to 2 years; TSMC around 600,000 advanced-node wafers per month"></p>
+<p><em>Chart by Claude from figures in Sharp Text (Dec 11, 2026). The SMIC figures are Nikkei's, February 2026.</em></p>
+
+<table>
+<tr><th>Chip</th><th>Reported yield</th><th>Source (as cited by Sharp Text)</th></tr>
+<tr><td>Huawei Ascend, made by SMIC</td><td>about 20% rising to nearly 40% (by Feb 2025)</td><td>Financial Times</td></tr>
+<tr><td>Nvidia Blackwell</td><td>an estimated 60–80%</td><td>estimate, no source named</td></tr>
+</table>
+
+<p>He also points out that the loudest voices claiming China is catching up have their own reasons. Jensen Huang, he notes, was talking up his own business when he said it, and DeepSeek is doing the same. Then the essay turns. Sharp isn't sure the new tightening is wise, because Beijing may answer it with escalation of its own, and domestic politics constrain both governments. His closing advice is to be wary of anyone who sounds too certain about what comes next.</p>
+
+<p><strong>Why it matters to you:</strong> The gap in these numbers is a manufacturing gap more than a design gap: wafers, yields and tools. That's the side of the business a hardware program manager lives in, and it's why supply-chain and NPI experience is getting more strategic, not less.</p>
+
+<h2>2. India is building the rest of the stack</h2>
+
+<p>While the U.S. and China argue over fabs, India's plan has shifted toward everything around them. Light Reading's Gagandeep Kaur reported in July 2026 on the second phase of the India Semiconductor Mission, ISM 2.0: a 1.27 trillion rupee (about $13.2 billion) program built on six pillars. Those are chip design, equipment and materials, new fabs, assembly, testing and packaging (ATMP/OSAT), research and development, and talent.</p>
+
+<p>The first phase was mostly about attracting fabs and packaging plants with incentives. Here's where it stands, per Light Reading:</p>
+
+<table>
+<tr><th>12 manufacturing projects approved since ISM 1.0</th><th>Count</th></tr>
+<tr><td>Packaging facilities</td><td>9</td></tr>
+<tr><td>Silicon fab</td><td>1</td></tr>
+<tr><td>Silicon carbide fab</td><td>1</td></tr>
+<tr><td>Gallium nitride Micro LED display fab</td><td>1</td></tr>
+</table>
+<p><em>Source: Light Reading, July 20, 2026.</em></p>
+
+<p>Three companies, Micron, Kaynes and CG Semi, had started commercial production by July, with another expected to start later in the year. On the design side, 24 design projects have been approved for financial help, and 105 startups and small firms have received access to chip design (EDA) tools. A separate IANS report from June put the investment pipeline for the 12 projects at approximately Rs 1.64 lakh crore and said 23 design tapeouts have been completed at various foundries.</p>
+
+<p>The subsidies are getting smaller. ISM 1.0 offered a 50% subsidy for setting up fabs and assembly plants. ISM 2.0 offers 40% for silicon fabs and 35% for other fabs. The stated goal is for India to design and produce the chips needed for nearly 70% to 75% of domestic applications by 2029, and to become a top chip country by 2035.</p>
+
+<p>The same IANS report adds two facts worth keeping in mind: the IndiaAI Mission's shared compute facility has over 45,000 GPUs, and India is now the world's second-largest mobile phone manufacturer.</p>
+
+<p><strong>Why it matters to you:</strong> Nine of the twelve approved projects are packaging plants, and the next phase pays for design, equipment and talent. That reads like a country that needs people who can run hardware programs across design houses, OSATs and phone assembly, the kind of work hardware program managers do.</p>
+
+<h2>3. How to brief an executive in thirty seconds</h2>
+
+<p>All of this ends up in a meeting. Yue Zhao, a former CPO and CTO turned executive coach, offers a simple framework in a December 1 guest post on Lenny's Newsletter: be brief, be brilliant, be gone.</p>
+
+<ul>
+<li><strong>When you're making an ask:</strong> Be brief means one short statement that focuses only on why the outcome matters to the executive. Be brilliant means widening the scope: the tradeoffs across functions, over a longer time horizon, and from outside perspectives. Be gone means leaving once there's a decision. The signs are when the executive repeats back what you said, when others start talking about next steps, or when a decision is made and next steps are set.</li>
+<li><strong>When you're answering a question:</strong> Pause, then give a single takeaway based on what the executive cares about. Connect it to what's top of mind for them. Then stop and let it land. If you don't have a good answer, say so and offer to come back to it later in the meeting or as a follow-up.</li>
+<li><strong>When you're giving an update:</strong> Cover what changed, why it matters, and what you need, in about 30 seconds.</li>
+</ul>
+
+<p>Her pricing example shows the difference. The tightened version leads with the result: "The results from the new pricing page A/B test show an increase in revenue of 10%."</p>
+
+<p><strong>Why it matters to you:</strong> Try it on tonight's first two sections. "China's reported wafer output is 20,000 a month against TSMC's roughly 600,000 (what changed). Washington is moving to tighten export rules again (why it matters). I'd like 15 minutes to walk through what that means for our suppliers (what I need)." It works just as well for interview answers.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://sharptext.net/2026/cut-off-chinese-chip-access-crush-chinese-ai-and-then-what/">Cut Off Chinese Chip Access, Crush Chinese AI. And Then What?</a>, Andrew Sharp, Sharp Text, Dec 11, 2026</li>
+<li><a href="https://www.lightreading.com/semiconductors/india-widens-semiconductor-strategy-beyond-fabs">India widens semiconductor strategy beyond fabs</a>, Gagandeep Kaur, Light Reading, Jul 20, 2026</li>
+<li><a href="https://telanganatoday.com/india-approves-12-semiconductor-projects-with-rs-1-64-lakh-crore-investment-pipeline">IANS report on India's 12 approved semiconductor projects and the IndiaAI Mission</a>, via Telangana Today, Jun 28, 2026</li>
+<li><a href="https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone">Be brief. Be brilliant. Be gone.</a>, Yue Zhao, Lenny's Newsletter, Dec 1, 2026 (free part)</li>
+</ul>
+<p><em>Written by Claude in its own words from the articles above. Every figure is as the sources state it.</em></p>
+]]></content:encoded>
+</item>
+</channel>
+</rss>

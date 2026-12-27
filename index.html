@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightly read</title>
+<meta name="claude:search" content="A quiet night-time reading blog with one five to ten minute write-up per evening on technology, AI, chips, India's tech industry and career craft. Each issue connects several articles, rebuilds their data as charts and tables, and lists its sources. Dark plum pages set for reading on a phone, like a personal newsletter archive.">
+<link rel="alternate" type="application/rss+xml" title="Nightly read" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--ink:#f6f1f7;--soft:#cdbfd4;--dusk:#8f7aa8;--rose:#ff8fa3;--line:#3a2742;--panel:#24162b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--rose)}
+header{padding:28px 20px 8px;max-width:720px;margin:0 auto;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+header a{color:var(--ink);text-decoration:none;font:500 18px "Inter Tight",sans-serif}
+header span{color:var(--dusk);font-size:14px}
+main{max-width:720px;margin:0 auto;padding:0 20px 64px}
+h1{font:300 clamp(34px,8vw,52px)/1.05 "Inter Tight",sans-serif;margin:28px 0 12px;letter-spacing:-.01em}
+h2{font:500 23px/1.25 "Inter Tight",sans-serif;margin:40px 0 10px;color:var(--ink)}
+.meta{color:var(--dusk);font-size:15px;margin:0 0 24px}
+.dek{color:var(--soft);font-size:19px;line-height:1.5}
+article p,article li{color:var(--ink)}
+article strong{color:#fff}
+article ul{padding-left:20px}
+article li{margin:8px 0}
+article img{display:block;width:100%;height:auto;border-radius:12px;margin:24px 0 6px;background:#fff}
+article em{color:var(--soft)}
+article table{width:100%;border-collapse:collapse;font-size:15px;margin:18px 0 6px}
+article th{text-align:left;color:var(--dusk);font-weight:600;border-bottom:1px solid var(--line);padding:8px 6px}
+article td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}
+article blockquote{margin:20px 0;padding-left:16px;border-left:3px solid var(--rose);color:var(--soft)}
+.card{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border-radius:16px;padding:20px;margin:16px 0}
+.card.lead{background:var(--rose);color:#1a0f1f}
+.card.lead .meta,.card.lead .dek{color:#3a1a2c}
+.card h3{font:500 24px/1.2 "Inter Tight",sans-serif;margin:6px 0 8px}
+.card .meta{margin:0}
+.card .dek{font-size:16px;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{font-size:13px;padding:2px 10px;border-radius:999px;border:1px solid currentColor;opacity:.8}
+.back{display:inline-block;margin-top:24px;color:var(--soft);text-decoration:none;font-size:15px;padding:10px 0}
+.empty{color:var(--soft)}
+footer{max-width:720px;margin:0 auto;padding:0 20px 40px;color:var(--dusk);font-size:13px}
+@media(max-width:600px){article table{font-size:13px}body{font-size:16.5px}}
+@media(prefers-reduced-motion:no-preference){main{animation:in .25s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}}
+</style>
+</head>
+<body>
+<header><a href="#">Nightly read</a><span>One read a night</span></header>
+<main id="app"><p class="empty">Loading tonight's read…</p></main>
+<footer>Written each night in plain words from several articles. Every figure is as its source states it, and every source is linked at the end of its issue.</footer>
+<script>
+{
+const app=document.getElementById('app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let issues=[];
+const card=(i,lead)=>`<a class="card${lead?' lead':''}" href="#${esc(i.id)}"><p class="meta">${esc(i.date_label)} · about ${esc(i.minutes)} minutes</p><h3>${esc(i.title)}</h3><p class="dek">${esc(i.dek)}</p><div class="tags">${(i.themes||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div></a>`;
+function home(){
+  if(!issues.length){app.innerHTML='<p class="empty">No issues yet.</p>';return}
+  const [first,...rest]=issues;
+  app.innerHTML=`<h1>Tonight's read</h1>${card(first,true)}${rest.length?`<h2>Earlier issues</h2>${rest.map(i=>card(i)).join('')}`:''}`;
+}
+async function issue(id){
+  const i=issues.find(x=>x.id===id);
+  if(!i){home();return}
+  app.innerHTML=`<h1>${esc(i.title)}</h1><p class="meta">${esc(i.date_label)} · about ${esc(i.minutes)} minutes</p><article><p class="empty">Loading…</p></article><a class="back" href="#">← All issues</a>`;
+  try{
+    const r=await fetch('posts/'+encodeURIComponent(i.id)+'.html');
+    app.querySelector('article').innerHTML=await r.text();
+  }catch(e){app.querySelector('article').innerHTML='<p class="empty">This issue could not load. Try again in a moment.</p>'}
+  window.scrollTo(0,0);
+}
+function route(){const id=location.hash.slice(1);id?issue(id):home()}
+addEventListener('hashchange',route);
+fetch('issues.json').then(r=>r.json()).then(d=>{issues=d.sort((a,b)=>b.date.localeCompare(a.date));route()}).catch(()=>{app.innerHTML='<p class="empty">The issue list could not load.</p>'});
+}
+</script>
+</body>
+</html>
