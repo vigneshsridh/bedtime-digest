@@ -66,7 +66,7 @@ async function issue(id){
   if(!i){home();return}
   app.innerHTML=`<h1>${esc(i.title)}</h1><p class="meta">${esc(i.date_label)} · about ${esc(i.minutes)} minutes</p><article><p class="empty">Loading…</p></article><a class="back" href="#">← All issues</a>`;
   try{
-    const r=await fetch('posts/'+encodeURIComponent(i.id)+'.html');
+    const r=await fetch('content/'+encodeURIComponent(i.id)+'.html');
     app.querySelector('article').innerHTML=await r.text();
   }catch(e){app.querySelector('article').innerHTML='<p class="empty">This issue could not load. Try again in a moment.</p>'}
   window.scrollTo(0,0);
